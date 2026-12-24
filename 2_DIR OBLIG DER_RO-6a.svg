@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="604"
+   height="604"
+   viewBox="-906 -906 2416 2416"
+   version="1.1"
+   id="svg5"
+   sodipodi:docname="Drawing 22.svg"
+   inkscape:version="1.2.2 (732a01da63, 2022-12-09)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview7"
+     pagecolor="#ffffff"
+     bordercolor="#111111"
+     borderopacity="1"
+     inkscape:pageshadow="0"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="1"
+     inkscape:document-units="px"
+     showgrid="false"
+     units="px"
+     inkscape:showpageshadow="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="0.834386"
+     inkscape:cx="728.67953"
+     inkscape:cy="231.30781"
+     inkscape:window-width="1920"
+     inkscape:window-height="1057"
+     inkscape:window-x="-8"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1" />
+  <defs
+     id="defs2" />
+  <g
+     inkscape:label="Lager 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(0,-392)">
+    <circle
+       style="fill:#000000;fill-rule:evenodd;stroke:none;stroke-width:1.09328;stroke-linecap:round"
+       id="path785"
+       cx="302"
+       cy="694"
+       r="301" />
+    <circle
+       style="fill:#ffffff;fill-rule:evenodd;stroke:none;stroke-width:1.08965;stroke-linecap:round"
+       id="circle1934"
+       cx="302"
+       cy="694"
+       r="300" />
+    <circle
+       style="fill:#004595;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:1.05333;stroke-linecap:round"
+       id="circle1990"
+       cx="302"
+       cy="694"
+       r="290" />
+    <circle
+       style="fill:#ffffff;fill-rule:evenodd;stroke:none;stroke-width:0.171273;stroke-linecap:round;stroke-dashoffset:12"
+       id="path5148"
+       cx="421.14801"
+       cy="681.62201"
+       r="14.997" />
+    <circle
+       style="fill:#ffffff;fill-rule:evenodd;stroke:none;stroke-width:0.171273;stroke-linecap:round;stroke-dashoffset:12"
+       id="circle5630"
+       cx="289.62201"
+       cy="813.14801"
+       r="14.997" />
+    <path
+       id="rect3358"
+       style="fill:#ffffff;fill-rule:evenodd;stroke:none;stroke-width:1.05;stroke-linecap:round;stroke-dashoffset:12"
+       d="m 282.772,799.80703 41.49999,-21.31001 -213.544,-213.544 62.225,-62.225 213.544,213.544 21.31001,-41.5 28.172,4.628 26.18099,174.76 -174.76,-26.181 z"
+       sodipodi:nodetypes="cccccccccc" />
+  </g>
+</svg>
